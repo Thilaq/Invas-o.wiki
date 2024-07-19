@@ -119,7 +119,11 @@ Para limpar os rastros de suas atividades após explorar um sistema utilizando M
 
     swift
 
-execute -f cmd -a "/c echo 'Texto que deseja adicionar' > C:\\caminho\\para\\o\\arquivo.txt"
+execute -f cmd -a "/c echo 'Texto que deseja adicionar' > C:\Users\Public\Desktop\thiago\"
+
+ou
+
+mkdir C:\Users\Public\Desktop\thiago\
 
 Isso cria um arquivo de texto na pasta especificada no sistema Windows 7.
 
