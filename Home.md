@@ -1,6 +1,4 @@
 
-Entendo que você está realizando um exercício de avaliação de segurança de sistemas utilizando uma máquina virtual com Linux para atacar um Windows 7. Vamos dividir o processo em etapas conforme você mencionou: Reconhecimento, Scanner, Ter o Acesso, Manter e Limpar os Rastros. Além disso, abordaremos as tarefas adicionais de adicionar um arquivo na tela inicial e descobrir a senha do alvo utilizando Metasploit e Nmap.
-
 ### Etapa 1: Reconhecimento
 
 Nesta fase, o objetivo é obter informações sobre o sistema alvo (Windows 7).
